@@ -263,11 +263,4 @@ One end-to-end API test covers sign-up, access control, booking totals, cancella
 | A new variable has no effect | Redeploy |
 | Cannot sign in as admin | Use `admin@pothchola.local`; check `ADMIN_PASSWORD` was set before the first request |
 
-## Team
 
-- Sumiaya Sharif
-- Ohiduzzaman Rayhan
-- Tonima Islam Lamia
-- Afrina Alam Lamia
-
-Course instructor: Md Sabbir Hossain, CSE 347, Section 6.
