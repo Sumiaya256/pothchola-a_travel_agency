@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your booking | Pothchola</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main class="narrow">
+<div class="panel">
+  <h2 id="package-title">Loading…</h2>
+  <p class="small" id="package-details"></p>
+  <img id="pkgImg" class="cover" alt="">
+  <div class="fields cols">
+    <label for="people">People travelling<input type="number" id="people" min="1" value="1"></label>
+    <label for="singleRooms">Single rooms (1 person)<input type="number" id="singleRooms" min="0" value="0"></label>
+    <label for="doubleRooms">Double rooms (2 people)<input type="number" id="doubleRooms" min="0" value="0"></label>
+    <label for="familyRooms">Family rooms (3 to 4 people)<input type="number" id="familyRooms" min="0" value="0"></label>
+  </div>
+  <div class="totals">
+    <div class="row"><span>Transport</span><strong id="tTransport"></strong></div>
+    <div class="row"><span>Meals</span><strong id="tFullBoard"></strong></div>
+    <div class="row"><span>Rooms</span><strong id="tAccommodation"></strong></div>
+    <div class="row total-amount"><span>Total</span><strong id="tGrand"></strong></div>
+  </div>
+  <div id="err" class="error" hidden></div>
+  <div class="actions">
+    <a class="btn" href="travelPackages.html">Back to packages</a>
+    <button id="confirmBooking" class="btn primary" disabled>Continue to payment</button>
+  </div>
+</div>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="api.js"></script>
+<script src="layout.js"></script>
+<script src="booking.js"></script>
+</body>
+</html>

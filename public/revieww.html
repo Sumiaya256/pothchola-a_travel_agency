@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reviews | Pothchola</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main>
+<div class="page-head"><h1>Traveller reviews</h1><p>Signed-in travellers can write one review and edit it later.</p></div>
+<div class="two">
+  <div class="panel">
+    <h2>Your review</h2>
+    <form id="reviewForm" class="fields">
+      <div><div class="rating"><input type="radio" name="rating" id="star5" value="5"><label for="star5" title="5 out of 5">★</label><input type="radio" name="rating" id="star4" value="4"><label for="star4" title="4 out of 5">★</label><input type="radio" name="rating" id="star3" value="3"><label for="star3" title="3 out of 5">★</label><input type="radio" name="rating" id="star2" value="2"><label for="star2" title="2 out of 5">★</label><input type="radio" name="rating" id="star1" value="1"><label for="star1" title="1 out of 5">★</label></div></div>
+      <label for="userName">Name<input type="text" id="userName"></label>
+      <label for="reviewText">Review<textarea id="reviewText" rows="5" maxlength="1000"></textarea></label>
+      <button type="submit">Submit Review</button>
+    </form>
+  </div>
+  <div class="panel">
+    <div id="avgRating">No reviews yet</div>
+    <div id="reviewsList"></div>
+  </div>
+</div>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="api.js"></script>
+<script src="layout.js"></script>
+<script src="revieww.js"></script>
+</body>
+</html>

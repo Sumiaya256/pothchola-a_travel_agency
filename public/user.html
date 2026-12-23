@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | Pothchola</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main class="form-page">
+<div id="topMessage" class="top-message" role="status">Welcome to Pothchola</div>
+<div id="userGreeting" class="panel" style="display:none">
+  <div><h2 id="greetName"></h2><p id="greetEmail"></p>
+  <div class="actions"><a class="btn primary" href="travelPackages.html">Browse packages</a></div></div>
+</div>
+<section class="panel" id="signupSection">
+  <h2>Create your account</h2>
+  <form id="signupForm" class="fields">
+    <label for="fullName">Full name<input type="text" id="fullName" required autocomplete="name"></label>
+    <label for="email">Email<input type="email" id="email" required autocomplete="email"></label>
+    <label for="mobileNumber">Mobile number<input type="tel" id="mobileNumber" required autocomplete="tel"></label>
+    <label for="nationality">Nationality (optional)<input type="text" id="nationality" ></label>
+    <label for="password">Password (6 or more characters)<input type="password" id="password" required autocomplete="new-password"></label>
+    <button type="submit">Create account</button>
+  </form>
+  <p class="swap">Already have an account? <a href="user.html?mode=signin">Sign in</a></p>
+</section>
+<section class="panel" id="loginSection">
+  <h2>Sign in</h2>
+  <form id="loginForm" class="fields">
+    <label for="loginEmail">Email<input type="email" id="loginEmail" required autocomplete="email"></label>
+    <label for="loginPassword">Password<input type="password" id="loginPassword" required autocomplete="current-password"></label>
+    <button type="submit">Sign in</button>
+  </form>
+  <button id="recoverBtn" class="link" type="button">Forgot your password?</button>
+  <p class="swap">New here? <a href="user.html?mode=signup">Create an account</a></p>
+</section>
+<section class="panel" id="recoverSection" style="display:none">
+  <h2>Reset your password</h2>
+  <form id="recoverForm" class="fields">
+    <label for="recoverEmail">Email<input type="email" id="recoverEmail" required></label>
+    <button type="button" id="sendCodeBtn">Send reset code</button>
+    <label for="resetCode">6-digit code<input type="text" id="resetCode" required inputmode="numeric"></label>
+    <label for="newPassword">New password<input type="password" id="newPassword" required autocomplete="new-password"></label>
+    <label for="confirmPassword">New password again<input type="password" id="confirmPassword" required autocomplete="new-password"></label>
+    <button type="submit">Update password</button>
+  </form>
+  <p class="swap"><a href="user.html?mode=signin">Back to sign in</a></p>
+</section>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="api.js"></script>
+<script src="layout.js"></script>
+<script src="user.js"></script>
+</body>
+</html>

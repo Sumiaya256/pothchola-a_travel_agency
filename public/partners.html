@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Partner with us | Pothchola</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main class="narrow">
+<div class="page-head"><h1>Partner with us</h1><p>Run a hotel, transport or food service? Tell us about it and we will get in touch.</p></div>
+<div class="panel">
+  <form id="applyPartnerForm" class="fields cols">
+    <label for="a_org">Business name<input type="text" id="a_org" required></label>
+    <label for="a_type">Type<select id="a_type" required><option value="">Select a type</option><option value="accommodation">Accommodation</option><option value="transport">Transport</option><option value="food">Food and drink</option></select></label>
+    <label for="a_contact">Contact person<input type="text" id="a_contact" required></label>
+    <label for="a_location">Area you cover<input type="text" id="a_location" ></label>
+    <label for="a_email">Email<input type="email" id="a_email" required></label>
+    <label for="a_phone">Phone<input type="tel" id="a_phone" required placeholder="+8801XXXXXXXXX"></label>
+    <label class="wide" for="a_services">Services<input type="text" id="a_services" placeholder="Rooms, airport pickup"></label>
+    <label class="wide" for="a_desc">About your business<textarea id="a_desc" rows="4"></textarea></label>
+    <div class="row wide"><button type="submit">Send application</button><span id="applyMsg" role="status"></span></div>
+  </form>
+</div>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="api.js"></script>
+<script src="layout.js"></script>
+<script src="partners.js"></script>
+</body>
+</html>

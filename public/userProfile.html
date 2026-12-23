@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My profile | Pothchola</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main>
+<div class="page-head"><h1>My profile</h1></div>
+<div id="guardMessage" class="top-message" style="display:none"></div>
+<section class="panel">
+  <h2>Your details</h2>
+  <form id="profileForm" class="fields cols">
+    <label for="pfName">Full name<input type="text" id="pfName" required></label>
+    <label for="pfEmail">Email<input type="email" id="pfEmail" required></label>
+    <label for="pfMobile">Mobile number<input type="tel" id="pfMobile" ></label>
+    <label for="pfNationality">Nationality<input type="text" id="pfNationality" ></label>
+    <div class="row wide"><button type="submit">Save changes</button><span id="saveStatus" role="status"></span></div>
+  </form>
+</section>
+<section class="panel" id="bookingsCard">
+  <h2>My bookings</h2>
+  <div id="bookingsList" class="list"></div>
+  <p id="noBookings" style="display:none">No bookings yet. <a href="travelPackages.html">Find a trip</a>.</p>
+</section>
+<section class="panel" id="myReviewsCard">
+  <h2>My review</h2>
+  <div id="myReviewsList" class="list"></div>
+  <p id="noMyReviews" style="display:none">You have not written a review yet.</p>
+  <a id="openReviewsBtn" class="btn" href="revieww.html">Write or edit a review</a>
+</section>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="api.js"></script>
+<script src="layout.js"></script>
+<script src="userProfile.js"></script>
+</body>
+</html>

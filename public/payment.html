@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment | Pothchola</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main class="narrow">
+<div class="page-head"><h1>Payment</h1></div>
+<div class="panel">
+  <p><strong id="summary-package-name"></strong> package, <span id="summary-location"></span></p>
+  <p>People: <span id="summary-people"></span>. Rooms: <span id="summary-room-type"></span></p>
+  <p class="total-amount">Total: <span id="summary-total-cost"></span> BDT</p>
+</div>
+<div class="panel">
+  <h2>How do you want to pay?</h2>
+  <div class="payment-methods">
+    <button type="button" class="method-card" data-method="bkash">bKash</button>
+    <button type="button" class="method-card" data-method="nagad">Nagad</button>
+    <button type="button" class="method-card" data-method="bank-transfer">Bank transfer</button>
+  </div>
+  <div id="bkash-details" class="payment-details-form" style="display:none">
+    <h3>Pay with bKash</h3>
+    <ol>
+      <li>Dial *247# and choose Payment.</li>
+      <li>Merchant number: <strong>017XXXXXXXX</strong></li>
+      <li>Amount: <strong id="bkash-amount"></strong> BDT</li>
+      <li>Reference: <strong>Pothchola</strong></li>
+      <li>Enter your PIN to confirm.</li>
+    </ol>
+    <label for="bkash-trxid">bKash transaction ID<input type="text" id="bkash-trxid" placeholder="8 to 15 characters"></label>
+    <div class="actions"><button class="confirm-payment-btn" data-method="bkash">Send booking</button></div>
+  </div>
+  <div id="nagad-details" class="payment-details-form" style="display:none">
+    <h3>Pay with Nagad</h3>
+    <ol>
+      <li>Dial *167# and choose Payment.</li>
+      <li>Merchant number: <strong>019XXXXXXXX</strong></li>
+      <li>Amount: <strong id="nagad-amount"></strong> BDT</li>
+      <li>Reference: <strong>Pothchola</strong></li>
+      <li>Enter your PIN to confirm.</li>
+    </ol>
+    <label for="nagad-trxid">Nagad transaction ID<input type="text" id="nagad-trxid" placeholder="8 to 15 characters"></label>
+    <div class="actions"><button class="confirm-payment-btn" data-method="nagad">Send booking</button></div>
+  </div>
+  <div id="bank-transfer-details" class="payment-details-form" style="display:none">
+    <p>Send your booking now. We will contact you with the bank details.</p>
+    <div class="actions"><button class="confirm-payment-btn" data-method="bank-transfer">Send booking</button></div>
+  </div>
+</div>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="api.js"></script>
+<script src="layout.js"></script>
+<script src="payment.js"></script>
+</body>
+</html>

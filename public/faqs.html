@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQs | Pothchola</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="site-header" id="site-header"></header>
+<main>
+<div class="page-head"><h1>Questions and answers</h1><p>Read common questions, or ask your own.</p></div>
+<div class="two">
+  <div class="panel">
+    <h2>Answers</h2>
+    <div id="qaList"></div>
+    <p id="emptyQAs" style="display:none">No questions yet.</p>
+  </div>
+  <div class="panel">
+    <h2>Ask a question</h2>
+    <form id="askForm" class="fields">
+      <label for="askName">Name (optional)<input type="text" id="askName" ></label>
+      <label for="askEmail">Email (optional)<input type="email" id="askEmail" ></label>
+      <label for="askText">Question<textarea id="askText" rows="4" required></textarea></label>
+      <button type="submit">Send question</button>
+      <div id="askStatus" role="status"></div>
+    </form>
+  </div>
+</div>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="api.js"></script>
+<script src="layout.js"></script>
+<script src="faqs.js"></script>
+</body>
+</html>

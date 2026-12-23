@@ -1,0 +1,14 @@
+{
+  "name": "pothchola-backend",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "create-admin": "node manage.js create-admin",
+    "reset-password": "node manage.js reset-password",
+    "test": "node --test"
+  },
+  "dependencies": { "@libsql/client": "^0.15.0",
+    "express": "^5.1.0" }
+}
